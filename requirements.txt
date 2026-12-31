@@ -1,0 +1,4 @@
+# Standard library only (no runtime deps).
+#
+# dev/tests:
+#   pytest>=7.0
